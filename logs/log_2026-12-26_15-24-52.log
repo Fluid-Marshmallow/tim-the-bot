@@ -1,0 +1,16 @@
+2026-12-26 15:24:52 INFO     __main__: Log has been created.
+2026-12-26 15:24:52 WARNING  discord.client: PyNaCl is not installed, voice will NOT be supported
+2026-12-26 15:24:52 WARNING  discord.client: davey is not installed, voice will NOT be supported
+2026-12-26 15:24:52 INFO     __main__: Channel events are ready.
+2026-12-26 15:24:52 INFO     __main__: Gateway events are ready.
+2026-12-26 15:24:52 INFO     __main__: Member events are ready.
+2026-12-26 15:24:52 INFO     __main__: Message events are ready.
+2026-12-26 15:24:52 INFO     __main__: Thread events are ready.
+2026-12-26 15:24:52 INFO     discord.client: logging in using static token
+2026-12-26 15:24:53 INFO     discord.gateway: Shard ID None has connected to Gateway (Session ID: a5a44ba581cad3517d81f01a42eb83da).
+2026-12-26 15:24:55 INFO     gateway_events: Tim-The-Bot#1354 is logged in.
+2026-12-26 15:25:06 INFO     thread_events: A thread has passed away. aaaa was born 2026-12-26 21:23:36.866000+00:00, and hopefully lived a fruitful life.
+2026-12-26 15:25:42 INFO     thread_events: A new thread has been made! It has been named aa2, and was born at 2026-12-26 21:25:41.097000+00:00.
+2026-12-26 15:25:57 INFO     channel_events: A channel has passed away. numnum was born 2026-12-26 21:16:45.927000+00:00, and hopefully lived a fruitful life.
+2026-12-26 15:25:57 INFO     thread_events: A thread has passed away. thread was born 2026-12-26 21:17:16.189000+00:00, and hopefully lived a fruitful life.
+2026-12-26 15:25:57 INFO     thread_events: A thread has passed away. aa2 was born 2026-12-26 21:25:41.097000+00:00, and hopefully lived a fruitful life.

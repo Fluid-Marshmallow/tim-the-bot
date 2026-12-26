@@ -1,0 +1,15 @@
+2026-12-26 15:23:11 INFO     __main__: Log has been created.
+2026-12-26 15:23:11 WARNING  discord.client: PyNaCl is not installed, voice will NOT be supported
+2026-12-26 15:23:11 WARNING  discord.client: davey is not installed, voice will NOT be supported
+2026-12-26 15:23:11 INFO     __main__: Channel events are ready.
+2026-12-26 15:23:11 INFO     __main__: Gateway events are ready.
+2026-12-26 15:23:11 INFO     __main__: Member events are ready.
+2026-12-26 15:23:11 INFO     __main__: Message events are ready.
+2026-12-26 15:23:11 INFO     __main__: Thread events are ready.
+2026-12-26 15:23:11 INFO     discord.client: logging in using static token
+2026-12-26 15:23:12 INFO     discord.gateway: Shard ID None has connected to Gateway (Session ID: d2ba4f7d760969553eaaf1adb070dbaf).
+2026-12-26 15:23:14 INFO     gateway_events: Tim-The-Bot#1354 is logged in.
+2026-12-26 15:23:37 INFO     message_events: fluidmarshmallow regretted something and edited their message.
+Before: aaaa
+After: aaaa
+2026-12-26 15:23:37 INFO     thread_events: A new thread has been made! It has been named aaaa, and was born at 2026-12-26 21:23:36.866000+00:00.

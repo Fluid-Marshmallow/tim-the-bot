@@ -1,0 +1,10 @@
+2026-12-26 14:15:14 INFO     Log has been created.
+2026-12-26 14:15:14 WARNING  PyNaCl is not installed, voice will NOT be supported
+2026-12-26 14:15:14 WARNING  davey is not installed, voice will NOT be supported
+2026-12-26 14:15:14 INFO     Channel events are ready.
+2026-12-26 14:15:14 INFO     Gateway events are ready.
+2026-12-26 14:15:14 INFO     Member events are ready.
+2026-12-26 14:15:14 INFO     Message events are ready.
+2026-12-26 14:15:14 INFO     logging in using static token
+2026-12-26 14:15:15 INFO     Shard ID None has connected to Gateway (Session ID: c1a8af678b3133ec2da426c80ae0d01c).
+2026-12-26 14:15:17 INFO     Tim-The-Bot#1354 is logged in.

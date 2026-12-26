@@ -1,0 +1,9 @@
+INFO:__main__:Log has been created.
+WARNING:discord.client:PyNaCl is not installed, voice will NOT be supported
+WARNING:discord.client:davey is not installed, voice will NOT be supported
+INFO:__main__:Channel events are ready.
+INFO:__main__:Gateway events are ready.
+INFO:__main__:Member events are ready.
+INFO:__main__:Message events are ready.
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: b6b4a9efae1b34cdb25cadbc50698354).

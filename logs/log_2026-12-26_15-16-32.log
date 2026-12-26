@@ -1,0 +1,14 @@
+2026-12-26 15:16:32 INFO     __main__: Log has been created.
+2026-12-26 15:16:32 WARNING  discord.client: PyNaCl is not installed, voice will NOT be supported
+2026-12-26 15:16:32 WARNING  discord.client: davey is not installed, voice will NOT be supported
+2026-12-26 15:16:32 INFO     __main__: Channel events are ready.
+2026-12-26 15:16:32 INFO     __main__: Gateway events are ready.
+2026-12-26 15:16:32 INFO     __main__: Member events are ready.
+2026-12-26 15:16:32 INFO     __main__: Message events are ready.
+2026-12-26 15:16:32 INFO     discord.client: logging in using static token
+2026-12-26 15:16:33 INFO     discord.gateway: Shard ID None has connected to Gateway (Session ID: d803638d4a99711548acd45301c9dfd7).
+2026-12-26 15:16:35 INFO     gateway_events: Tim-The-Bot#1354 is logged in.
+2026-12-26 15:16:46 INFO     channel_events: A new channel has been made! It has been named numnum, and was born at 2026-12-26 21:16:45.927000+00:00.
+2026-12-26 15:17:17 INFO     message_events: fluidmarshmallow regretted something and edited their message.
+Before: thread
+After: thread

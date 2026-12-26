@@ -1,0 +1,10 @@
+2026-12-26 14:34:12 INFO     __main__: Log has been created.
+2026-12-26 14:34:12 WARNING  discord.client: PyNaCl is not installed, voice will NOT be supported
+2026-12-26 14:34:12 WARNING  discord.client: davey is not installed, voice will NOT be supported
+2026-12-26 14:34:12 INFO     __main__: Channel events are ready.
+2026-12-26 14:34:12 INFO     __main__: Gateway events are ready.
+2026-12-26 14:34:12 INFO     __main__: Member events are ready.
+2026-12-26 14:34:12 INFO     __main__: Message events are ready.
+2026-12-26 14:34:12 INFO     discord.client: logging in using static token
+2026-12-26 14:34:13 INFO     discord.gateway: Shard ID None has connected to Gateway (Session ID: dae04da41444db6cb83447417fa4fc6d).
+2026-12-26 14:34:15 INFO     gateway_events: Tim-The-Bot#1354 is logged in.

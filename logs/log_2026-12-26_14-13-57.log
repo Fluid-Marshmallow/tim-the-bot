@@ -1,0 +1,10 @@
+INFO:__main__:Log has been created.
+WARNING:discord.client:PyNaCl is not installed, voice will NOT be supported
+WARNING:discord.client:davey is not installed, voice will NOT be supported
+INFO:__main__:Channel events are ready.
+INFO:__main__:Gateway events are ready.
+INFO:__main__:Member events are ready.
+INFO:__main__:Message events are ready.
+INFO:discord.client:logging in using static token
+INFO:discord.gateway:Shard ID None has connected to Gateway (Session ID: 83e82f1be41a2e59e421464610529aaf).
+INFO:gateway_events:Tim-The-Bot#1354 is logged in.
