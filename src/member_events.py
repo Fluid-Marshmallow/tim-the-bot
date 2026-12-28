@@ -4,7 +4,7 @@ import logging
 import os
 
 # Internal Dependencies
-from utilities import get_channel
+from utilities import *
 
 # Logging
 logger = logging.getLogger(__name__)
@@ -15,10 +15,18 @@ def member_event_callbacks(client):
     @client.event
     # Called when a Member joins a Guild
     async def on_member_join(member):
+        whitelist = read_whitelist()
+        if member.id not in whitelist:
+            guild = client.get_guild(int(os.getenv("SERVER_ID")))
+            
+            if guild is not None:
+                waiting_role = guild.get_role(int(os.getenv("WAITING_ROLE_ID")))
+                await member.add_roles(waiting_role)
+
         if (member.nick is not None):
-            log_message = f"Wow! {member.nick} ({member.name}) has joined the server! We now have {len(client.users)} members."
+            log_message = f"Wow! {member.nick} (@{member.name}) has joined the server! We now have {len(client.users)} members."
         else:
-            log_message = f"Wow! {member.name} has joined the server! We now have {len(client.users)} members."
+            log_message = f"Wow! @{member.name} has joined the server! We now have {len(client.users)} members."
         logger.info(log_message)
 
         try:
@@ -31,9 +39,9 @@ def member_event_callbacks(client):
     # Called when a Member leaves a Guild
     async def on_member_remove(member):
         if (member.nick is not None):
-            log_message = f"{member.nick} ({member.name}) has left the server. They were probably lame anyways. We now have {len(client.users)} members."
+            log_message = f"{member.nick} (@{member.name}) has left the server. They were probably lame anyways. We now have {len(client.users)-1} members."
         else:
-            log_message = f"{member.name} has left the server. They were probably lame anyways. We now have {len(client.users)} members."
+            log_message = f"{member.name} has left the server. They were probably lame anyways. We now have {len(client.users)-1} members."
         logger.info(log_message)
 
         try:
@@ -76,7 +84,7 @@ def member_event_callbacks(client):
     @client.event
     # Called when a User gets banned from a Guild
     async def on_member_ban(guild, user):
-        log_message = f"{user.name} has been banned from the server. Good riddance. We now have {len(client.users)} members."
+        log_message = f"@{user.name} has been banned from the server. Good riddance. We now have {len(client.users)-1} members."
         logger.info(log_message)
     
         try:

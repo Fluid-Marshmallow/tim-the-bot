@@ -1,21 +1,23 @@
 # External Dependencies
+import datetime
 import discord
 import logging
 import os
 
 # Internal Dependencies
-from utilities import get_channel
+from utilities import *
 
 # Logging
 logger = logging.getLogger(__name__)
 
 
 def channel_event_callbacks(client):
-
+    discord.TextChannel.created_at
     @client.event
     # Called whenever a guild channel is created
     async def on_guild_channel_create(channel):
-        log_message = f"A new channel has been made! It has been named {channel.name}, and was born at {channel.created_at}."
+        time_string = datetime.datetime.strftime(channel.created_at, "%m-%d-%Y at %H:%M")
+        log_message = f"A new channel has been made! It has been named `{channel.name}`, and was born on {time_string}."
         logger.info(log_message)
 
         try:
@@ -27,7 +29,8 @@ def channel_event_callbacks(client):
     @client.event
     # Called whenever a guild channel is created
     async def on_guild_channel_delete(channel):
-        log_message = f"A channel has passed away. {channel.name} was born {channel.created_at}, and hopefully lived a fruitful life."
+        time_string = datetime.datetime.strftime(channel.created_at, "%m-%d-%Y at %H:%M")
+        log_message = f"A channel has passed away. {channel.name} was born on {time_string}, and hopefully lived a fruitful life."
         logger.info(log_message)
 
         try:
@@ -58,7 +61,7 @@ def channel_event_callbacks(client):
         if (before.name == after.name):
             return
                 
-        log_message = f"A *private* channel (whatever the difference is) has moved on to a new part of it's life! {before.name} has become {after.name}!"
+        log_message = f"A *private* channel has moved on to a new part of it's life! {before.name} has become {after.name}!"
         logger.info(log_message)
 
         try:

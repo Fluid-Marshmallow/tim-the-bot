@@ -4,7 +4,7 @@ import logging
 import os
 
 # Internal Dependencies
-from utilities import get_channel
+from utilities import *
 
 # Logging
 logger = logging.getLogger(__name__)
@@ -41,10 +41,14 @@ def message_event_callbacks(client):
     @client.event
     # Called when a Message is deleted
     async def on_message_delete(message):
-        if (message.author.nick is not None):
-            log_message = f"{message.author.nick} ({message.author.name}) regretted something and deleted this message: {message.content}"
+
+        if type(message.author) is discord.Member:
+            if (message.author.nick is not None):
+                log_message = f"{message.author.nick} (@{message.author.name}) regretted something and deleted this message: {message.content}"
+            else:
+                log_message = f"@{message.author.name} regretted something and deleted this message: {message.content}"
         else:
-            log_message = f"{message.author.name} regretted something and deleted this message: {message.content}"
+            log_message = f"@{message.author.name} regretted something and deleted this message: {message.content}"
         logger.info(log_message)
 
         try:

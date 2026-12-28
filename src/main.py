@@ -22,19 +22,19 @@ LOGGING_FOLDER_PATH = "logs"
 
 def main():
 
+    # Set up logging
     load_dotenv()
     logging_setup(LOGGING_FOLDER_PATH)
     logger.info("Log has been created.")
 
-    intents = discord.Intents.default()
-    intents.message_content = True
-
+    # Set up Discord client
+    intents = discord.Intents.all()
     client = discord.Client(intents=intents)
-
+            
     channel_event_callbacks(client)
     logger.info("Channel events are ready.")
 
-    gateway_event_callbacks(client)
+    gateway_event_callbacks(client, False)
     logger.info("Gateway events are ready.")
 
     member_event_callbacks(client)

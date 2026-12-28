@@ -16,5 +16,33 @@ def logging_setup(logging_folder_path, level=logging.INFO):
         )
 
 
+def read_whitelist():
+    whitelist = {}
+    with open(os.getenv("WHITELIST_FILE_PATH")) as whitelist_file:
+        whitelist_file.readline()
+        for line in whitelist_file.readlines():
+            id, name = line.strip().split(',')
+            whitelist[int(id)] = name
+    return whitelist
+
+
+def whitelist_all_non_waiting_members(guild):
+    whitelist = read_whitelist()
+    print("aaaa")
+    waiting_role = guild.get_role(int(os.getenv("WAITING_ROLE_ID")))
+    print(waiting_role)
+
+    if waiting_role is None:
+        return
+    
+    with open(os.getenv("WHITELIST_FILE_PATH"), 'a') as whitelist_file:
+        for member in guild.members:
+            if (member.id not in whitelist) and (waiting_role not in member.roles):
+                whitelist.append((member.id, member.name))
+                            
+                line = f"{member.id},{member.name}\n"
+                whitelist_file.write(line)
+
+
 async def get_channel(client, channel_id_env_key):
     return await client.fetch_channel(os.getenv(channel_id_env_key))

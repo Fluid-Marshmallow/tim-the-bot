@@ -1,10 +1,11 @@
 # External Dependencies
+import datetime
 import discord
 import logging
 import os
 
 # Internal Dependencies
-from utilities import get_channel
+from utilities import *
 
 # Logging
 logger = logging.getLogger(__name__)
@@ -15,7 +16,8 @@ def thread_event_callbacks(client):
     @client.event
     # Called whenever a thread is created
     async def on_thread_create(thread):
-        log_message = f"A new thread has been made! It has been named {thread.name}, and was born at {thread.created_at}."
+        time_string = datetime.datetime.strftime(thread.created_at, "%m-%d-%Y at %H:%M")
+        log_message = f"A new thread has been made! It has been named `{thread.name}`, and was born on {time_string}."
         logger.info(log_message)
 
         try:
@@ -42,7 +44,7 @@ def thread_event_callbacks(client):
         if (before.name == after.name):
             return
         
-        log_message = f"A thread has moved on to a new part of it's life! {before.name} has become {after.name}!"
+        log_message = f"A thread has moved on to a new part of it's life! `{before.name}` has become `{after.name}`!"
         logger.info(log_message)
 
         try:
@@ -54,7 +56,8 @@ def thread_event_callbacks(client):
     @client.event
     # Called whenever a thread is removed
     async def on_thread_remove(thread):
-        log_message = f"A thread has been removed. {thread.name} was born {thread.created_at}, and hopefully lived a fruitful life."
+        time_string = datetime.datetime.strftime(thread.created_at, "%m-%d-%Y at %H:%M")
+        log_message = f"A thread has been removed. `{thread.name}` was born on {time_string}, and hopefully lived a fruitful life."
         logger.info(log_message)
 
         try:
@@ -66,7 +69,8 @@ def thread_event_callbacks(client):
     @client.event
     # Called whenever a thread is deleted
     async def on_thread_delete(thread):
-        log_message = f"A thread has passed away. {thread.name} was born {thread.created_at}, and hopefully lived a fruitful life."
+        time_string = datetime.datetime.strftime(thread.created_at, "%m-%d-%Y at %H:%M")
+        log_message = f"A thread has passed away. `{thread.name}` was born on {time_string}, and hopefully lived a fruitful life."
         logger.info(log_message)
 
         try:
