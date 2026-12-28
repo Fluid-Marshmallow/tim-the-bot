@@ -31,8 +31,8 @@ def main():
     intents = discord.Intents.all()
     client = discord.Client(intents=intents)
             
-    channel_event_callbacks(client)
-    logger.info("Channel events are ready.")
+    # channel_event_callbacks(client)
+    # logger.info("Channel events are ready.")
 
     gateway_event_callbacks(client, False)
     logger.info("Gateway events are ready.")
@@ -40,11 +40,11 @@ def main():
     member_event_callbacks(client)
     logger.info("Member events are ready.")
     
-    message_event_callbacks(client)
-    logger.info("Message events are ready.")
+    # message_event_callbacks(client)
+    # logger.info("Message events are ready.")
 
-    thread_event_callbacks(client)
-    logger.info("Thread events are ready.")
+    # thread_event_callbacks(client)
+    # logger.info("Thread events are ready.")
 
     client.run(os.getenv("TIM_THE_BOT_TOKEN"))
 

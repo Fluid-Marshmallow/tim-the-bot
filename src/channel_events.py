@@ -12,7 +12,7 @@ logger = logging.getLogger(__name__)
 
 
 def channel_event_callbacks(client):
-    discord.TextChannel.created_at
+    
     @client.event
     # Called whenever a guild channel is created
     async def on_guild_channel_create(channel):

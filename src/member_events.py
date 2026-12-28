@@ -34,7 +34,7 @@ def member_event_callbacks(client):
             await log_channel.send(log_message)
         except:
             logger.error("Message from method 'on_member_join' failed to send.")
-
+    return
     @client.event
     # Called when a Member leaves a Guild
     async def on_member_remove(member):
