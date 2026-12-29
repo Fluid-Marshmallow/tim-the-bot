@@ -1,4 +1,5 @@
 # External Dependencies
+import datetime
 import discord
 import logging
 import os
@@ -15,8 +16,9 @@ def member_event_callbacks(client):
     @client.event
     # Called when a Member joins a Guild
     async def on_member_join(member):
+        member_age = (datetime.datetime.today() - member.created_at).total_seconds()
         whitelist = read_whitelist()
-        if member.id not in whitelist:
+        if (member.id not in whitelist) and (member_age < 604800):
             guild = client.get_guild(int(os.getenv("SERVER_ID")))
             
             if guild is not None:
